@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albert · 个人作品集</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#031023;color:#f3f9ff;font:16px/1.8 "Microsoft YaHei",sans-serif;--accent:#a9ddff;--line:#a0d3ff40}
+body.day{background:#f0faff;color:#052344;--accent:#07537d;--line:#00446f40}
+a{color:inherit;text-decoration:none}
+header{min-height:100svh;background:url(night.jpg) 72% center/cover;position:relative;display:grid;align-items:center}
+.day header{background-image:url(day.jpg)}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between}
+nav{position:absolute;top:0;width:100%;padding:26px 7%;font-size:15px}
+.logo{font:bold 17px Arial;letter-spacing:4px;display:flex;align-items:center;gap:12px}
+.links{display:flex;gap:3vw}
+.links a:hover,footer a:hover{text-decoration:underline;text-underline-offset:7px}
+.switch{padding:3px;border:1px solid var(--line);border-radius:30px;display:flex}
+button{border:none;border-radius:30px;background:none;color:inherit;font:14px/2.25 sans-serif;padding:0 14px;cursor:pointer}
+button[aria-pressed=true],.cta{background:#eaf8ff;color:#092744}
+.day button[aria-pressed=true],.day .cta{background:#063253;color:white}
+.intro{padding:100px 9%}
+small{font:600 12px Arial;letter-spacing:4px;color:var(--accent)}
+small:before{content:"✦ ─── ";letter-spacing:0;margin-right:12px}
+h1{font:normal clamp(85px,12vw,185px)/1 Georgia,serif;margin:18px 0;letter-spacing:-.055em}
+h1:after{content:"✦";font-size:.23em;vertical-align:top;margin-left:.35em;color:var(--accent);text-shadow:0 0 22px}
+.intro p{font-size:clamp(16px,1.4vw,22px);letter-spacing:2px;margin:0 0 38px}
+.cta{display:inline-flex;align-items:center;gap:30px;border-radius:40px;padding:12px 26px;font-weight:600;transition:transform .25s}
+.cta:hover{transform:translateY(-4px)}
+b{font:24px Arial}
+.down{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:white;font-size:25px}
+main,footer{width:84%;max-width:1250px;margin:auto}
+section{padding:10vh 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,4vw,54px);margin:6px 0 32px;font-weight:500}
+.row{gap:6%}
+img{width:100%;display:block;border-radius:15px;border:1px solid #5686a350}
+.cover{width:54%;transition:transform .3s}
+.cover:hover{transform:scale(1.02)}
+article{flex:1}
+h3{font-size:clamp(23px,2vw,34px);line-height:1.5;margin:12px 0}
+main p{opacity:.83;line-height:2;margin:12px 0 28px;max-width:690px}
+footer{padding:32px 0;font-size:14px}
+@media(max-width:760px){
+nav{padding:20px 5%;font-size:13px}.logo{letter-spacing:2px;font-size:13px}.logo svg,.home{display:none}
+button{font-size:12px;padding:0 8px}
+header{background-position:82% center}.intro{padding:0 7%;margin-top:14svh}
+.day header{background-position:72% center}
+.day .intro p{background:#e1f6ffbd;width:fit-content;padding:2px 7px;border-radius:5px}
+.intro p{letter-spacing:0;font-size:15px;margin-bottom:26px}
+.row{display:block}.cover{width:100%;display:block;margin-bottom:25px}
+section{padding:65px 0}small{letter-spacing:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="home">
+<nav><a class="logo" href="#home"><svg width="36" height="28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M0 10Q9 -1 18 7T36 5M0 17Q9 6 18 14T36 12M0 24Q9 13 18 21T36 19"/></svg>ALBERT</a>
+<div class="links"><a class="home" href="#home">首页</a><a href="#works">作品集</a><a href="#about">关于我</a></div>
+<div class="switch"><button aria-pressed="false">☀ 白天</button><button aria-pressed="true">☾ 夜晚</button></div></nav>
+<div class="intro"><small>PERSONAL PORTFOLIO</small><h1>Albert</h1>
+<p>探索 AI 在高校财务与科研中的应用</p>
+<a class="cta" href="#works">查看作品 <b>→</b></a></div>
+<a href="#works" class="down" aria-label="向下浏览">↓</a>
+</header>
+<main>
+<section id="works"><small>SELECTED WORK</small><h2>作品集</h2>
+<div class="row">
+<a class="cover" target="_blank" rel="noopener noreferrer" href="https://reimburse-agent-demo.app.workbuddy.host/?sharecode=BQEJ4Y5HYZ"><img src="finance.png" alt="区域科研院校财务AI系统架构图，点击打开演示"></a>
+<article><small>01　/　AI AGENTS</small><h3>区域科研院校财务AI系统</h3>
+<p>从一张发票的查验，到各学院的预算分析，这套系统把高校财务工作拆分为 12 个智能体场景。打开架构图，选择报销、稽核或预算，体验具体流程。</p>
+<a class="cta" target="_blank" rel="noopener noreferrer" href="https://reimburse-agent-demo.app.workbuddy.host/?sharecode=BQEJ4Y5HYZ">打开演示 <b>↗</b></a></article>
+</div></section>
+<section id="about"><small>ABOUT ME</small><h2>你好，我是 Albert。</h2>
+<p>我关注高校财务与科研工作中的实际问题。这里收录了我做的 AI 应用原型，你可以直接打开演示，看看它们是怎么工作的。</p></section>
+</main>
+<footer><span>© Albert</span><a href="#home">回到顶部 ↑</a></footer>
+<script>
+const buttons=document.querySelectorAll('button')
+function theme(day){
+ document.body.classList.toggle('day',day)
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(day===(i===0))))
+ try{localStorage.setItem('mode',day?'day':'night')}catch{}
+}
+buttons.forEach((b,i)=>b.onclick=()=>theme(i===0))
+try{theme(localStorage.getItem('mode')==='day')}catch{}
+</script>
+</html>
+
